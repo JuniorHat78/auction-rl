@@ -1,0 +1,6 @@
+2026-01-10 18:03:12 | INFO | Starting smoke test
+2026-01-10 18:03:12 | INFO | Log directory: runs\smoke\20260110_100312
+2026-01-10 18:03:12 | INFO | Args: {'eval_episodes': 200, 'regret_samples': 200, 'train_episodes': 200, 'skip_train': False, 'seed': 0, 'log_dir': None}
+2026-01-10 18:03:12 | INFO | baseline second mean_revenue=0.3051 std_revenue=0.2365 regret=0.0001
+2026-01-10 18:03:15 | INFO | train last episode=200 avg_reward=0.2340 avg_regret=0.0000
+2026-01-10 18:03:15 | INFO | Smoke test complete

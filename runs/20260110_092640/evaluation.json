@@ -1,0 +1,32 @@
+{
+  "learned": {
+    "name": "learned",
+    "mean_revenue": 0.6646818265256882,
+    "std_revenue": 0.23607587431300245,
+    "regret": 0.1544882831999348
+  },
+  "random": {
+    "name": "random",
+    "mean_revenue": 0.5032688461401915,
+    "std_revenue": 0.29004966091854834,
+    "regret": 0.4621179620219027
+  },
+  "first": {
+    "name": "first",
+    "mean_revenue": 0.6586803382715667,
+    "std_revenue": 0.23641716341164007,
+    "regret": 0.15104249652575294
+  },
+  "second": {
+    "name": "second",
+    "mean_revenue": 0.3297603862658754,
+    "std_revenue": 0.23843826696828793,
+    "regret": 4.29030497064572e-05
+  },
+  "myerson": {
+    "name": "myerson",
+    "mean_revenue": 0.4154840441691781,
+    "std_revenue": 0.25833900297874823,
+    "regret": 2.9798392018685727e-05
+  }
+}

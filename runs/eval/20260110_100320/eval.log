@@ -1,0 +1,10 @@
+2026-01-10 18:03:20 | INFO | Starting evaluation
+2026-01-10 18:03:20 | INFO | Log directory: runs\eval\20260110_100320
+2026-01-10 18:03:20 | INFO | Args: {'mechanism': 'second', 'compare': True, 'distribution': 'uniform', 'episodes': 2000, 'regret_samples': 500, 'deviation_steps': 21, 'policy_path': None, 'hidden_dim': 64, 'plot': False, 'plot_dir': 'plots', 'log_dir': None, 'shuffle_bidders': True, 'n_bidders': 2, 'payment_bins': 21, 'seed': 0, 'beta_alpha': 2.0, 'beta_beta': 2.0}
+2026-01-10 18:03:22 | INFO | Distribution: uniform
+2026-01-10 18:03:22 | INFO | Episodes: 2000
+2026-01-10 18:03:22 | INFO | Regret samples: 500
+2026-01-10 18:03:22 | INFO | eval random mean_revenue=0.5049 std_revenue=0.2898 regret=0.4620
+2026-01-10 18:03:22 | INFO | eval first mean_revenue=0.6681 std_revenue=0.2367 regret=0.1476
+2026-01-10 18:03:22 | INFO | eval second mean_revenue=0.3374 std_revenue=0.2417 regret=0.0000
+2026-01-10 18:03:22 | INFO | eval myerson mean_revenue=0.4277 std_revenue=0.2545 regret=0.0000

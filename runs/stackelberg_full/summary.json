@@ -1,0 +1,29 @@
+{
+  "sym_uniform": {
+    "second_price_bne": 0.3330516815185547,
+    "first_price_bne": 0.3321407735347748,
+    "truthful_ppo_bne": 0.3266732096672058,
+    "myopic_ppo_bne": 0.32940152287483215,
+    "stackelberg_es_bne": 0.41193845868110657,
+    "stackelberg_es_hedge": 0.4118490904569626,
+    "myerson_bne": 0.4126623868942261
+  },
+  "asym_uniform": {
+    "second_price_bne": 0.41816246509552,
+    "first_price_bne": 0.4582558870315552,
+    "truthful_ppo_bne": 0.4536495506763458,
+    "myopic_ppo_bne": 0.45363327860832214,
+    "stackelberg_es_bne": 0.6411528587341309,
+    "stackelberg_es_hedge": 0.6363164687156677,
+    "myerson_bne": 0.6448934674263
+  },
+  "sym_beta": {
+    "second_price_bne": 0.36555808782577515,
+    "first_price_bne": 0.36346864700317383,
+    "truthful_ppo_bne": 0.35630539059638977,
+    "myopic_ppo_bne": 0.3602144122123718,
+    "stackelberg_es_bne": 0.40956974029541016,
+    "stackelberg_es_hedge": 0.45594160437583925,
+    "myerson_bne": 0.4079267978668213
+  }
+}

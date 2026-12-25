@@ -1,0 +1,63 @@
+2026-01-10 18:15:53 | INFO | Starting training run
+2026-01-10 18:15:53 | INFO | Run directory: runs\20260110_101553
+2026-01-10 18:15:53 | INFO | Args: {'episodes': 50000, 'batch_size': 256, 'eval_every': 1000, 'eval_episodes': 5000, 'regret_samples': 1000, 'deviation_steps': 21, 'plot': True, 'plot_dir': 'plots', 'regret_weight': 0.3, 'regret_steps': 11, 'shuffle_bidders': True, 'n_bidders': 2, 'payment_bins': 21, 'seed': 0, 'distribution': 'uniform', 'beta_alpha': 2.0, 'beta_beta': 2.0, 'hidden_dim': 64, 'lr': 0.0003, 'clip_eps': 0.2, 'entropy_coef': 0.01, 'value_coef': 0.5, 'max_grad_norm': 0.5, 'epochs': 4, 'device': 'cpu'}
+2026-01-10 18:15:53 | INFO | Manifest written to runs\20260110_101553\manifest.json
+2026-01-10 18:28:42 | INFO | metric episode=1000 avg_reward=0.1476 avg_raw_reward=0.2014 avg_regret=0.1794 loss=-0.0657
+2026-01-10 18:28:42 | INFO | metric episode=2000 avg_reward=0.1557 avg_raw_reward=0.2157 avg_regret=0.2001 loss=-0.0633
+2026-01-10 18:28:42 | INFO | metric episode=3000 avg_reward=0.1810 avg_raw_reward=0.2410 avg_regret=0.2000 loss=-0.0762
+2026-01-10 18:28:42 | INFO | metric episode=4000 avg_reward=0.2029 avg_raw_reward=0.2628 avg_regret=0.1995 loss=-0.0713
+2026-01-10 18:28:42 | INFO | metric episode=5000 avg_reward=0.2327 avg_raw_reward=0.2905 avg_regret=0.1927 loss=-0.0619
+2026-01-10 18:28:42 | INFO | metric episode=6000 avg_reward=0.2640 avg_raw_reward=0.3239 avg_regret=0.1996 loss=-0.0813
+2026-01-10 18:28:42 | INFO | metric episode=7000 avg_reward=0.2885 avg_raw_reward=0.3484 avg_regret=0.1996 loss=-0.0884
+2026-01-10 18:28:42 | INFO | metric episode=8000 avg_reward=0.3134 avg_raw_reward=0.3835 avg_regret=0.2336 loss=-0.1030
+2026-01-10 18:28:42 | INFO | metric episode=9000 avg_reward=0.3500 avg_raw_reward=0.4247 avg_regret=0.2487 loss=-0.1116
+2026-01-10 18:28:42 | INFO | metric episode=10000 avg_reward=0.3869 avg_raw_reward=0.4590 avg_regret=0.2405 loss=-0.0952
+2026-01-10 18:28:42 | INFO | metric episode=11000 avg_reward=0.4146 avg_raw_reward=0.4815 avg_regret=0.2232 loss=-0.0834
+2026-01-10 18:28:42 | INFO | metric episode=12000 avg_reward=0.4442 avg_raw_reward=0.4983 avg_regret=0.1803 loss=-0.0775
+2026-01-10 18:28:42 | INFO | metric episode=13000 avg_reward=0.4820 avg_raw_reward=0.5286 avg_regret=0.1550 loss=-0.0680
+2026-01-10 18:28:42 | INFO | metric episode=14000 avg_reward=0.4918 avg_raw_reward=0.5387 avg_regret=0.1565 loss=-0.0732
+2026-01-10 18:28:42 | INFO | metric episode=15000 avg_reward=0.5207 avg_raw_reward=0.5644 avg_regret=0.1457 loss=-0.0728
+2026-01-10 18:28:42 | INFO | metric episode=16000 avg_reward=0.5285 avg_raw_reward=0.5734 avg_regret=0.1496 loss=-0.0799
+2026-01-10 18:28:42 | INFO | metric episode=17000 avg_reward=0.5288 avg_raw_reward=0.5716 avg_regret=0.1426 loss=-0.0612
+2026-01-10 18:28:42 | INFO | metric episode=18000 avg_reward=0.5607 avg_raw_reward=0.6029 avg_regret=0.1408 loss=-0.0616
+2026-01-10 18:28:42 | INFO | metric episode=19000 avg_reward=0.5636 avg_raw_reward=0.6078 avg_regret=0.1473 loss=-0.0513
+2026-01-10 18:28:42 | INFO | metric episode=20000 avg_reward=0.5844 avg_raw_reward=0.6289 avg_regret=0.1481 loss=-0.0535
+2026-01-10 18:28:42 | INFO | metric episode=21000 avg_reward=0.5797 avg_raw_reward=0.6228 avg_regret=0.1439 loss=-0.0537
+2026-01-10 18:28:42 | INFO | metric episode=22000 avg_reward=0.5862 avg_raw_reward=0.6312 avg_regret=0.1500 loss=-0.0424
+2026-01-10 18:28:42 | INFO | metric episode=23000 avg_reward=0.5875 avg_raw_reward=0.6308 avg_regret=0.1441 loss=-0.0412
+2026-01-10 18:28:42 | INFO | metric episode=24000 avg_reward=0.5950 avg_raw_reward=0.6384 avg_regret=0.1448 loss=-0.0415
+2026-01-10 18:28:42 | INFO | metric episode=25000 avg_reward=0.6024 avg_raw_reward=0.6466 avg_regret=0.1475 loss=-0.0435
+2026-01-10 18:28:42 | INFO | metric episode=26000 avg_reward=0.6016 avg_raw_reward=0.6453 avg_regret=0.1457 loss=-0.0308
+2026-01-10 18:28:42 | INFO | metric episode=27000 avg_reward=0.6019 avg_raw_reward=0.6446 avg_regret=0.1421 loss=-0.0409
+2026-01-10 18:28:42 | INFO | metric episode=28000 avg_reward=0.6027 avg_raw_reward=0.6450 avg_regret=0.1410 loss=-0.0357
+2026-01-10 18:28:42 | INFO | metric episode=29000 avg_reward=0.6103 avg_raw_reward=0.6531 avg_regret=0.1426 loss=-0.0314
+2026-01-10 18:28:42 | INFO | metric episode=30000 avg_reward=0.6140 avg_raw_reward=0.6572 avg_regret=0.1441 loss=-0.0290
+2026-01-10 18:28:42 | INFO | metric episode=31000 avg_reward=0.6009 avg_raw_reward=0.6429 avg_regret=0.1402 loss=-0.0263
+2026-01-10 18:28:42 | INFO | metric episode=32000 avg_reward=0.6097 avg_raw_reward=0.6517 avg_regret=0.1398 loss=-0.0372
+2026-01-10 18:28:42 | INFO | metric episode=33000 avg_reward=0.6304 avg_raw_reward=0.6733 avg_regret=0.1429 loss=-0.0295
+2026-01-10 18:28:42 | INFO | metric episode=34000 avg_reward=0.6174 avg_raw_reward=0.6600 avg_regret=0.1418 loss=-0.0533
+2026-01-10 18:28:42 | INFO | metric episode=35000 avg_reward=0.6038 avg_raw_reward=0.6467 avg_regret=0.1431 loss=-0.0313
+2026-01-10 18:28:42 | INFO | metric episode=36000 avg_reward=0.6270 avg_raw_reward=0.6714 avg_regret=0.1482 loss=-0.0352
+2026-01-10 18:28:42 | INFO | metric episode=37000 avg_reward=0.6280 avg_raw_reward=0.6710 avg_regret=0.1434 loss=-0.0391
+2026-01-10 18:28:42 | INFO | metric episode=38000 avg_reward=0.6059 avg_raw_reward=0.6467 avg_regret=0.1362 loss=-0.0393
+2026-01-10 18:28:42 | INFO | metric episode=39000 avg_reward=0.6091 avg_raw_reward=0.6521 avg_regret=0.1435 loss=-0.0300
+2026-01-10 18:28:42 | INFO | metric episode=40000 avg_reward=0.6164 avg_raw_reward=0.6601 avg_regret=0.1455 loss=-0.0391
+2026-01-10 18:28:42 | INFO | metric episode=41000 avg_reward=0.6286 avg_raw_reward=0.6713 avg_regret=0.1423 loss=-0.0306
+2026-01-10 18:28:42 | INFO | metric episode=42000 avg_reward=0.6188 avg_raw_reward=0.6616 avg_regret=0.1425 loss=-0.0266
+2026-01-10 18:28:42 | INFO | metric episode=43000 avg_reward=0.6142 avg_raw_reward=0.6560 avg_regret=0.1396 loss=-0.0264
+2026-01-10 18:28:42 | INFO | metric episode=44000 avg_reward=0.6244 avg_raw_reward=0.6667 avg_regret=0.1411 loss=-0.0390
+2026-01-10 18:28:42 | INFO | metric episode=45000 avg_reward=0.6224 avg_raw_reward=0.6679 avg_regret=0.1516 loss=-0.0139
+2026-01-10 18:28:42 | INFO | metric episode=46000 avg_reward=0.6123 avg_raw_reward=0.6562 avg_regret=0.1464 loss=-0.0360
+2026-01-10 18:28:42 | INFO | metric episode=47000 avg_reward=0.6170 avg_raw_reward=0.6589 avg_regret=0.1398 loss=-0.0246
+2026-01-10 18:28:42 | INFO | metric episode=48000 avg_reward=0.6237 avg_raw_reward=0.6665 avg_regret=0.1427 loss=-0.0270
+2026-01-10 18:28:42 | INFO | metric episode=49000 avg_reward=0.6246 avg_raw_reward=0.6686 avg_regret=0.1466 loss=-0.0220
+2026-01-10 18:28:42 | INFO | metric episode=50000 avg_reward=0.6145 avg_raw_reward=0.6574 avg_regret=0.1432 loss=-0.0440
+2026-01-10 18:28:59 | INFO | eval random mean_revenue=0.5033 std_revenue=0.2900 regret=0.4621
+2026-01-10 18:28:59 | INFO | eval first mean_revenue=0.6587 std_revenue=0.2364 regret=0.1510
+2026-01-10 18:28:59 | INFO | eval second mean_revenue=0.3298 std_revenue=0.2384 regret=0.0000
+2026-01-10 18:28:59 | INFO | eval myerson mean_revenue=0.4155 std_revenue=0.2583 regret=0.0000
+2026-01-10 18:28:59 | INFO | eval learned mean_revenue=0.6647 std_revenue=0.2361 regret=0.1542
+2026-01-10 18:28:59 | INFO | Evaluation reports saved to runs\20260110_101553
+2026-01-10 18:29:03 | INFO | Plots saved to runs\20260110_101553\plots
+2026-01-10 18:29:03 | INFO | Checkpoint saved to runs\20260110_101553\policy.pt
+2026-01-10 18:29:03 | INFO | Run complete. Metrics saved to runs\20260110_101553\metrics.csv

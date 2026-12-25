@@ -1,0 +1,317 @@
+{
+  "scenario": "Symmetric U[0, 1] x U[0, 1]",
+  "reserves": [
+    0.5,
+    0.5
+  ],
+  "exact_myerson": 0.4166717529296875,
+  "first_price_truthful": 0.6666000485420227,
+  "first_price_bne": 0.33285656571388245,
+  "second_price_bne": 0.3281031548976898,
+  "first_price_myerson_reserve_bne": 0.4092704653739929,
+  "myerson_bne": 0.41511693596839905,
+  "myerson_hedge": 0.41479829251766204,
+  "truthful_ppo_truthful": 0.6579751372337341,
+  "truthful_ppo_bne": 0.3277495503425598,
+  "myopic_ppo_bne": 0.3296032249927521,
+  "stackelberg_es_bne": 0.41373786330223083,
+  "stackelberg_es_hedge": 0.40883647998174033,
+  "stackelberg_es_regret": 0.008641134947538376,
+  "stackelberg_es_exploitability": 0.0026091597974300385,
+  "stackelberg_es_ir_violation": 0.0,
+  "stackelberg_es_no_sale_rate": 0.2526496648788452,
+  "stackelberg_es_pct_of_myerson": 99.29587508468525,
+  "stackelberg_ic_bne": 0.41536998748779297,
+  "stackelberg_ic_hedge": 0.41410558273394904,
+  "stackelberg_ic_regret": 0.003779563121497631,
+  "stackelberg_ic_exploitability": 0.002622708212584257,
+  "stackelberg_ic_ir_violation": 0.0,
+  "stackelberg_ic_no_sale_rate": 0.24291129410266876,
+  "stackelberg_ic_pct_of_myerson": 99.6875801076647,
+  "es_history": [
+    {
+      "step": 0,
+      "bne_revenue": 1.2763467793774907e-07,
+      "truthful_revenue": 0.198899507522583,
+      "exploitability": 7.619382813572884e-08,
+      "truthful_regret": 0.12707509100437164,
+      "no_sale_rate": 0.333333283662796,
+      "best_bne_revenue": 1.2763467793774907e-07,
+      "sigma": 0.18
+    },
+    {
+      "step": 21,
+      "bne_revenue": 0.333140105009079,
+      "truthful_revenue": 0.46154019236564636,
+      "exploitability": 2.912428135459777e-05,
+      "truthful_regret": 0.016492679715156555,
+      "no_sale_rate": 0.016293209046125412,
+      "best_bne_revenue": 0.36511582136154175,
+      "sigma": 0.14249940076703432
+    },
+    {
+      "step": 42,
+      "bne_revenue": 0.40410006046295166,
+      "truthful_revenue": 0.5563593506813049,
+      "exploitability": 1.2908885764773004e-05,
+      "truthful_regret": 0.04145289584994316,
+      "no_sale_rate": 0.2140611857175827,
+      "best_bne_revenue": 0.40410006046295166,
+      "sigma": 0.11150147119705876
+    },
+    {
+      "step": 63,
+      "bne_revenue": 0.4122861325740814,
+      "truthful_revenue": 0.5275057554244995,
+      "exploitability": 1.4731454029970337e-05,
+      "truthful_regret": 0.030267657712101936,
+      "no_sale_rate": 0.23363405466079712,
+      "best_bne_revenue": 0.4135023057460785,
+      "sigma": 0.08724652884284034
+    },
+    {
+      "step": 84,
+      "bne_revenue": 0.410941481590271,
+      "truthful_revenue": 0.4617014527320862,
+      "exploitability": 0.0019830395467579365,
+      "truthful_regret": 0.008180266246199608,
+      "no_sale_rate": 0.23269711434841156,
+      "best_bne_revenue": 0.41949141025543213,
+      "sigma": 0.06826777004288857
+    },
+    {
+      "step": 105,
+      "bne_revenue": 0.4144233167171478,
+      "truthful_revenue": 0.4778248965740204,
+      "exploitability": 0.00015001623251009732,
+      "truthful_regret": 0.013695450499653816,
+      "no_sale_rate": 0.2554890811443329,
+      "best_bne_revenue": 0.41949141025543213,
+      "sigma": 0.05341746529565417
+    },
+    {
+      "step": 126,
+      "bne_revenue": 0.41875553131103516,
+      "truthful_revenue": 0.4807429313659668,
+      "exploitability": 0.0014536224771291018,
+      "truthful_regret": 0.016639504581689835,
+      "no_sale_rate": 0.24334321916103363,
+      "best_bne_revenue": 0.4214150309562683,
+      "sigma": 0.04179755097932422
+    },
+    {
+      "step": 147,
+      "bne_revenue": 0.41299158334732056,
+      "truthful_revenue": 0.48009592294692993,
+      "exploitability": 1.6271013009827584e-05,
+      "truthful_regret": 0.011758679524064064,
+      "no_sale_rate": 0.23364435136318207,
+      "best_bne_revenue": 0.4214150309562683,
+      "sigma": 0.032705319471819615
+    },
+    {
+      "step": 168,
+      "bne_revenue": 0.41600608825683594,
+      "truthful_revenue": 0.5233083367347717,
+      "exploitability": 3.185153036611155e-05,
+      "truthful_regret": 0.030303096398711205,
+      "no_sale_rate": 0.2573953866958618,
+      "best_bne_revenue": 0.4214150309562683,
+      "sigma": 0.02559092331229874
+    },
+    {
+      "step": 170,
+      "bne_revenue": 0.4129558801651001,
+      "truthful_revenue": 0.5218339562416077,
+      "exploitability": 1.8387720047030598e-05,
+      "truthful_regret": 0.029051214456558228,
+      "no_sale_rate": 0.244734987616539,
+      "best_bne_revenue": 0.4214150309562683,
+      "sigma": 0.025
+    }
+  ],
+  "ic_history": [
+    {
+      "step": 0,
+      "bne_revenue": 1.3821967570493143e-07,
+      "truthful_revenue": 0.26590901613235474,
+      "exploitability": 7.653579814359546e-08,
+      "truthful_regret": 0.15675777196884155,
+      "no_sale_rate": 0.33333322405815125,
+      "best_bne_revenue": 1.3821967570493143e-07,
+      "sigma": 0.18
+    },
+    {
+      "step": 21,
+      "bne_revenue": 0.3299638628959656,
+      "truthful_revenue": 0.42988094687461853,
+      "exploitability": 1.8801809346769005e-05,
+      "truthful_regret": 0.024619290605187416,
+      "no_sale_rate": 0.09304554760456085,
+      "best_bne_revenue": 0.3351747691631317,
+      "sigma": 0.14249940076703432
+    },
+    {
+      "step": 42,
+      "bne_revenue": 0.4072299301624298,
+      "truthful_revenue": 0.5318771600723267,
+      "exploitability": 1.4559549526893534e-05,
+      "truthful_regret": 0.03446875885128975,
+      "no_sale_rate": 0.21205441653728485,
+      "best_bne_revenue": 0.40371841192245483,
+      "sigma": 0.11150147119705876
+    },
+    {
+      "step": 63,
+      "bne_revenue": 0.4117492735385895,
+      "truthful_revenue": 0.4545694887638092,
+      "exploitability": 2.8619608201552182e-05,
+      "truthful_regret": 0.007567938417196274,
+      "no_sale_rate": 0.27126365900039673,
+      "best_bne_revenue": 0.41285547614097595,
+      "sigma": 0.08724652884284034
+    },
+    {
+      "step": 84,
+      "bne_revenue": 0.4124268591403961,
+      "truthful_revenue": 0.44410189986228943,
+      "exploitability": 0.0017919070087373257,
+      "truthful_regret": 0.003818764118477702,
+      "no_sale_rate": 0.2472381442785263,
+      "best_bne_revenue": 0.415181040763855,
+      "sigma": 0.06826777004288857
+    },
+    {
+      "step": 105,
+      "bne_revenue": 0.41468799114227295,
+      "truthful_revenue": 0.4263450503349304,
+      "exploitability": 0.0016417787410318851,
+      "truthful_regret": 0.0020857977215200663,
+      "no_sale_rate": 0.2320631444454193,
+      "best_bne_revenue": 0.4186449944972992,
+      "sigma": 0.05341746529565417
+    },
+    {
+      "step": 126,
+      "bne_revenue": 0.4144124984741211,
+      "truthful_revenue": 0.45618936419487,
+      "exploitability": 0.0010717669501900673,
+      "truthful_regret": 0.005987934302538633,
+      "no_sale_rate": 0.23576045036315918,
+      "best_bne_revenue": 0.4186449944972992,
+      "sigma": 0.04179755097932422
+    },
+    {
+      "step": 147,
+      "bne_revenue": 0.4129095673561096,
+      "truthful_revenue": 0.438120037317276,
+      "exploitability": 0.002353750169277191,
+      "truthful_regret": 0.005064566619694233,
+      "no_sale_rate": 0.2255631387233734,
+      "best_bne_revenue": 0.4186449944972992,
+      "sigma": 0.032705319471819615
+    },
+    {
+      "step": 168,
+      "bne_revenue": 0.4130449593067169,
+      "truthful_revenue": 0.4474112093448639,
+      "exploitability": 0.0003171765711158514,
+      "truthful_regret": 0.006628131493926048,
+      "no_sale_rate": 0.22627146542072296,
+      "best_bne_revenue": 0.4186449944972992,
+      "sigma": 0.02559092331229874
+    },
+    {
+      "step": 170,
+      "bne_revenue": 0.39422500133514404,
+      "truthful_revenue": 0.3977951407432556,
+      "exploitability": 3.277001087553799e-05,
+      "truthful_regret": 0.0031379861757159233,
+      "no_sale_rate": 0.19692479074001312,
+      "best_bne_revenue": 0.4186449944972992,
+      "sigma": 0.025
+    }
+  ],
+  "myopic_history": [
+    {
+      "step": 1,
+      "train_revenue": 0.0,
+      "bne_revenue": 5.473595479088544e-07,
+      "truthful_revenue": 0.30628353357315063,
+      "exploitability": 1.368753146380186e-07,
+      "no_sale_rate": 0.26676756143569946
+    },
+    {
+      "step": 7,
+      "train_revenue": 0.0,
+      "bne_revenue": 5.563038939726539e-06,
+      "truthful_revenue": 0.3316863477230072,
+      "exploitability": 5.465190042741597e-07,
+      "no_sale_rate": 0.2468540072441101
+    },
+    {
+      "step": 14,
+      "train_revenue": 0.02274491637945175,
+      "bne_revenue": 1.688546581135597e-05,
+      "truthful_revenue": 0.4341253340244293,
+      "exploitability": 1.5136877664190251e-05,
+      "no_sale_rate": 0.023701850324869156
+    },
+    {
+      "step": 21,
+      "train_revenue": 0.06502996385097504,
+      "bne_revenue": 0.11796993017196655,
+      "truthful_revenue": 0.4648877680301666,
+      "exploitability": 3.081739123445004e-05,
+      "no_sale_rate": 0.046232644468545914
+    },
+    {
+      "step": 28,
+      "train_revenue": 0.31360024213790894,
+      "bne_revenue": 0.31407102942466736,
+      "truthful_revenue": 0.5936815142631531,
+      "exploitability": 1.9780973161687143e-05,
+      "no_sale_rate": 0.00048642262117937207
+    },
+    {
+      "step": 35,
+      "train_revenue": 0.3298437297344208,
+      "bne_revenue": 0.32383179664611816,
+      "truthful_revenue": 0.6355339884757996,
+      "exploitability": 1.7052901966962963e-05,
+      "no_sale_rate": 6.303903501247987e-05
+    },
+    {
+      "step": 42,
+      "train_revenue": 0.3257080912590027,
+      "bne_revenue": 0.32667410373687744,
+      "truthful_revenue": 0.6491191387176514,
+      "exploitability": 1.7455098713980988e-05,
+      "no_sale_rate": 1.9726874597836286e-05
+    },
+    {
+      "step": 49,
+      "train_revenue": 0.32899758219718933,
+      "bne_revenue": 0.3258788287639618,
+      "truthful_revenue": 0.6543202996253967,
+      "exploitability": 1.7637921700952575e-05,
+      "no_sale_rate": 1.0567101526248734e-05
+    },
+    {
+      "step": 56,
+      "train_revenue": 0.3317669630050659,
+      "bne_revenue": 0.33047977089881897,
+      "truthful_revenue": 0.6587149500846863,
+      "exploitability": 1.681069261394441e-05,
+      "no_sale_rate": 5.191512173041701e-06
+    },
+    {
+      "step": 60,
+      "train_revenue": 0.32693272829055786,
+      "bne_revenue": 0.33085885643959045,
+      "truthful_revenue": 0.6592603921890259,
+      "exploitability": 1.7669921362539753e-05,
+      "no_sale_rate": 4.062330390297575e-06
+    }
+  ]
+}
